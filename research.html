@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<title>Research | Udhav Gawandalkar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research on gravity currents, hydrodynamic cavitation, ventilated supercavitation and particle-laden pipe flows using PIV, PLIF and X-ray densitometry.">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<header class="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="name" href="index.html"><b>Udhav</b> Gawandalkar</a>
+    <a href="index.html">about</a>
+    <a href="research.html" aria-current=page>research</a>
+    <a href="publications.html">publications</a>
+    <a href="cv.pdf">cv</a>
+    <button id="theme" hidden aria-label="Switch between light and dark">light</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1 class="page">Research</h1>
+  <nav class="jump" aria-label="On this page"><a href="#gravity-currents">Gravity currents</a><a href="#cavitation">Hydrodynamic cavitation</a><a href="#bubbly-flows">Ventilated supercavitation</a><a href="#pipe-flow">Particle-laden pipe flows</a></nav>
+
+  <section class="project">
+    <h2 id="gravity-currents">Gravity currents</h2>
+    <h3 class="sub" id="compositional-currents">Compositional gravity currents</h3>
+    <p>The propagation of a compositional (saline) gravity current on a mild slope is visualised by its density field. The current mixes with the ambient fluid via turbulent entrainment at the turbulent-non-turbulent interface, loses buoyancy, and stably stratifies while attaining a self-similar phase. All these factors influence current energetics and its propagation.</p>
+    <figure><div class="clip"><video src="media/saline-current.mp4" poster="media/saline-current.jpg" aria-label="Density field of a saline gravity current propagating on a mild slope" muted loop playsinline controls preload="none"></video></div></figure>
+
+    <p>An unsteady gravity current is shown propagating on a mild slope, visualised with simultaneous velocity (PIV) and density fields (PLIF) in a frame of reference moving with the current front at a Reynolds number of 10000. A full current spanning over 1800 mm is imaged with several cameras placed next to each other to address spatial inhomogeneity of the current while resolving smaller scales up to a few Taylor microscales. The animation flips from velocity fields to spanwise vorticity to concentration fields, providing us with an unprecedented peek into the internal structure of these buoyancy-driven turbulent flows.</p>
+    <figure>
+      <div class="fields" role="group" aria-label="Choose a measured field">
+    <button value="streamwise-velocity" aria-pressed="true" data-note="Velocity along the slope."><i class="m">u</i> velocity</button>
+    <button value="vertical-velocity" aria-pressed="false" data-note="Velocity perpendicular to the floor."><i class="m">v</i> velocity</button>
+    <button value="vorticity" aria-pressed="false" data-note="Spanwise vorticity, showing the small-scale rotation inside the current and along its upper edge.">Vorticity</button>
+    <button value="concentration" aria-pressed="false" data-note="Salt concentration, which sets the density difference that drives the current.">Concentration</button>
+      </div>
+      <div class="clip"><video id="field" src="media/field-streamwise-velocity.mp4" poster="media/field-streamwise-velocity.jpg" aria-label="Measured field inside a gravity current, in a frame moving with its front" muted loop playsinline controls preload="none"></video></div>
+      <figcaption id="field-note">Velocity along the slope.</figcaption>
+    </figure>
+
+    <p>The graphic shows the propagation of saline gravity currents with an identical initial reduced gravity on a varying degree of bottom slopes frozen at an identical propagation time instance. The density fields show faster currents, an increasingly unstable interface, enhanced mixing and entrainment of the surrounding fluid into the body of the current at steeper slopes. Full time series can be seen <a href="media/slope-time-series.jpg">here</a>.</p>
+    <figure class="mid"><div class="clip"><img src="media/slope-comparison.jpg" width="1500" height="1305" alt="Density fields of saline gravity currents on increasing bottom slopes at the same time instance" loading="lazy"></div></figure>
+
+    <h3 class="sub" id="particle-laden-currents">Particle-laden gravity currents</h3>
+    <p>The graphic shows the propagation of particle-laden gravity currents with an identical initial reduced gravity on a mild (2 deg) and steep slope (20 deg), visualised by the particle concentration fields measured using a 2-D X-ray densitometry system built at IFD, ETH Zurich. Particles are seen to be preferentially concentrated near the nose of the current. This effect is more pronounced at a steeper slope.</p>
+    <div class="pair">
+      <figure><div class="clip"><video src="media/particle-current-2deg.mp4" poster="media/particle-current-2deg.jpg" aria-label="X-ray particle concentration in a particle-laden current on a 2 degree slope" muted loop playsinline controls preload="none"></video></div></figure>
+      <figure><div class="clip"><video src="media/particle-current-20deg.mp4" poster="media/particle-current-20deg.jpg" aria-label="X-ray particle concentration in a particle-laden current on a 20 degree slope" muted loop playsinline controls preload="none"></video></div></figure>
+    </div>
+  </section>
+
+  <section class="project">
+    <h2 id="cavitation">Hydrodynamic cavitation</h2>
+    <p>Partial cavitation is characterised by quasi-periodic vapour cavity shedding and is commonplace in industrial settings. We studied vapour cavity shedding in an axisymmetric venturi, focusing on the cavity destabilising mechanisms.</p>
+    <p>With time-resolved X-ray densitometry and high-frequency pressure measurements, condensation shock fronts emanating from the previous cloud collapse were visualised and characterised. They were identified as a dominant shedding mechanism at a smaller cavitation number, i.e. more aggressive cavitation. In the graphic, yellow indicates vapour phase content while blue indicates liquid phase.</p>
+    <figure class="mid"><div class="clip"><video src="media/condensation-shock.mp4" poster="media/condensation-shock.jpg" aria-label="Vapour fraction in a cavitating venturi measured with time-resolved X-ray densitometry" muted loop playsinline controls preload="none"></video></div></figure>
+    <p>On the other hand, an extremely thin liquid film—“re-entrant jet”—sandwiched between the vapour cavity and the venturi wall was measured with tomographic imaging and PIV for the first time to elucidate its role in vapour shedding. We show that the re-entrant jet is present at all cavitation numbers but actively destabilises the growing cavity only at higher cavitation numbers, i.e. less aggressive cavitation.</p>
+    <p>In the graphic, the re-entrant jet shown in blue can be seen travelling upstream (against the bulk flow direction), where it will pinch the cavity off. These two mechanisms set distinct non-dimensional shedding frequencies, influencing the degree of surface erosion and forces resulting from cavitation.</p>
+    <figure><div class="clip"><video src="media/re-entrant-jet.mp4" poster="media/re-entrant-jet.jpg" aria-label="Re-entrant jet travelling upstream beneath the vapour cavity in the venturi" muted loop playsinline controls preload="none"></video></div></figure>
+  </section>
+
+  <section class="project">
+    <h2 id="bubbly-flows">Ventilated supercavitation</h2>
+    <p>Ventilated supercavity formation in the wake of a bluff body is visualised via void fraction with time-resolved X-ray densitometry (red = air, blue = water). Air is injected into the wake of a bluff body to study the characteristics of cavity closure and the mechanisms by which air is entrained/ejected to form a supercavity.</p>
+    <figure class="mid"><div class="clip"><video src="media/ventilated-cavity.mp4" poster="media/ventilated-cavity.jpg" aria-label="Void fraction of a ventilated supercavity forming in the wake of a bluff body" muted loop playsinline controls preload="none"></video></div></figure>
+    <p>X-ray imaging enabled quantification of gas ejection rates as a function of cavity closure type, relevant for drag reduction by air lubrication in ships and underwater vehicles.</p>
+  </section>
+
+  <section class="project">
+    <h2 id="pipe-flow">Particle-laden pipe flows</h2>
+    <p>Particle-laden turbulent pipe flows at Re ~ 2000 with neutrally buoyant inertial particles show particle migration and preferential arrangement in the radial direction, relevant for drag reduction for transporting dense slurries over a long distance.</p>
+    <figure><div class="clip"><video src="media/pipe-flow.mp4" poster="media/pipe-flow.jpg" aria-label="Neutrally buoyant inertial particles in a turbulent pipe flow" muted loop playsinline controls preload="none"></video></div></figure>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="mailto:ugawandalkar@ethz.ch">ugawandalkar@ethz.ch</a>
+    <a href="https://scholar.google.com/citations?user=gC8zw-wAAAAJ&amp;hl=en">Google Scholar</a>
+    <a href="https://orcid.org/0000-0002-7638-8721">ORCID</a>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
